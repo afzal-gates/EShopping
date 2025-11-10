@@ -6,9 +6,10 @@ import { IType } from '../shared/models/type';
 import { StoreService } from './store.service';
 
 @Component({
-  selector: 'app-store',
-  templateUrl: './store.component.html',
-  styleUrls: ['./store.component.scss']
+    selector: 'app-store',
+    templateUrl: './store.component.html',
+    styleUrls: ['./store.component.scss'],
+    standalone: false
 })
 export class StoreComponent implements OnInit {
   @ViewChild('search') searchTerm?: ElementRef;

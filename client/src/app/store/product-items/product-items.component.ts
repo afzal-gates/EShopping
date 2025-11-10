@@ -3,9 +3,10 @@ import { BasketService } from 'src/app/basket/basket.service';
 import { IProduct } from 'src/app/shared/models/product';
 
 @Component({
-  selector: 'app-product-items',
-  templateUrl: './product-items.component.html',
-  styleUrls: ['./product-items.component.scss']
+    selector: 'app-product-items',
+    templateUrl: './product-items.component.html',
+    styleUrls: ['./product-items.component.scss'],
+    standalone: false
 })
 export class ProductItemsComponent {
   @Input() product?: IProduct;

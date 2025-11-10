@@ -3,8 +3,9 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { AcntService } from '../acnt.service';
 
 @Component({
-  selector: 'app-signin-redirect-callback',
-  template: `<div></div>`
+    selector: 'app-signin-redirect-callback',
+    template: `<div></div>`,
+    standalone: false
 })
 export class SigninRedirectCallbackComponent implements OnInit {
   returnUrl: string;

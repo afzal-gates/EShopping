@@ -5,9 +5,10 @@ import { BasketService } from '../basket/basket.service';
 import { IBasket, IBasketItem } from '../shared/models/basket';
 
 @Component({
-  selector: 'app-checkout',
-  templateUrl: './checkout.component.html',
-  styleUrls: ['./checkout.component.scss']
+    selector: 'app-checkout',
+    templateUrl: './checkout.component.html',
+    styleUrls: ['./checkout.component.scss'],
+    standalone: false
 })
 export class CheckoutComponent implements OnInit {
   constructor(public basketService: BasketService, private acntService: AcntService){}

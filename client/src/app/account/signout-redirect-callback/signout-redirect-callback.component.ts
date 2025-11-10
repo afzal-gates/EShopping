@@ -5,8 +5,9 @@ import { Router } from '@angular/router';
 import { AcntService } from '../acnt.service';
 
 @Component({
-  selector: 'app-signout-redirect-callback',
-  template: `<div></div>`
+    selector: 'app-signout-redirect-callback',
+    template: `<div></div>`,
+    standalone: false
 })
 export class SignoutRedirectCallbackComponent implements OnInit {
 
