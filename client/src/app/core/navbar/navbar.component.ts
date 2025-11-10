@@ -2,7 +2,6 @@ import { Component, OnInit } from '@angular/core';
 import { AcntService } from 'src/app/account/acnt.service';
 import { BasketService } from 'src/app/basket/basket.service';
 import { IBasketItem } from 'src/app/shared/models/basket';
-import { TestBed, async } from '@angular/core/testing';
 
 @Component({
     selector: 'app-navbar',
